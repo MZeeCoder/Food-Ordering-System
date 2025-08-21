@@ -1,26 +1,15 @@
 import React from 'react'
-import FoodMenu from '../components/FoodMenu'
-import InfoCard from '../components/InfoCard'
-import MapComponent from '../components/MapComponent'
-import CustomerReviews from '../components/CustomerReviews'
-import PopularRestaurants from '../components/PopularRestaurants'
-import Footer from '../components/Footer'
+import Griding from '../(components)/RESTRAURANTCOMPONENT/Griding'
+import InfoCard from '../(components)/SPECIALCOMPONENTS/InfoCard'
+import MapComponent from '../(components)/SPECIALCOMPONENTS/MapComponent'
+import CustomerReviews from '../(components)/SPECIALCOMPONENTS/CustomerReviews'
+import PopularRestaurants from '../(components)/PopularRestaurants'
+import Footer from '../(components)/Footer'
 
 function page() {
   return (
     <div >
-      <h1 className="pl-45 text-3xl font-extrabold text-orange-500 mb-6">
-        Burgers
-      </h1>
-      <FoodMenu />
-      <h1 className="pl-45 text-3xl font-extrabold text-orange-500 mb-6">
-        Fries
-      </h1>
-      <FoodMenu />
-      <h1 className="pl-45 text-3xl font-extrabold text-orange-500 mb-6">
-        Cold Drinks
-      </h1>
-      <FoodMenu />
+      <Griding />
       <InfoCard />
       <MapComponent />
       <CustomerReviews />

@@ -1,11 +1,84 @@
 @import "tailwindcss";
 
-.container {
-    width: 100%;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
+@font-face {
+    font-family: "Poppins";
+    src: url("/Font/Poppins/Poppins-Regular.ttf") format("opentype");
+    font-style: normal;
+    font-display: swap;
+}
 
+
+@theme {
+    --font-poppins: "Poppins", sans-serif;
+}
+
+/* 16px,54px,18px,13px,32px,15px,24px, */
+/* Font sizes */
+.tx-12 {
+    font-size: 12px;
+}
+
+.tx-13 {
+    font-size: 13px;
+}
+
+.tx-15 {
+    font-size: 15px;
+}
+
+.tx-16 {
+    font-size: 16px;
+}
+
+.tx-18 {
+    font-size: 18px;
+}
+
+.tx-24 {
+    font-size: 24px;
+}
+
+.tx-32 {
+    font-size: 32px;
+}
+
+.tx-36 {
+    font-size: 36px;
+}
+
+.tx-54 {
+    font-size: 54px;
+}
+
+.tx-60 {
+    font-size: 60px;
+}
+
+.tx-68 {
+    font-size: 68px;
+}
+
+/* Font families */
+.fnt-poppins {
+    font-family: var(--font-poppins);
+}
+
+.fnt-regular {
+    font-family: var(--font-poppins);
+    font-weight: 400;
+}
+
+.fnt-medium {
+    font-family: var(--font-poppins);
+    font-weight: 500;
+}
+
+.fnt-semibold {
+    font-family: var(--font-poppins);
+    font-weight: 600;
+}
+
+.fnt-bold {
+    font-family: var(--font-poppins);
+    font-weight: 700;
 }

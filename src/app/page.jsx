@@ -1,20 +1,22 @@
 import React from "react";
 import Image from "next/image";
-import IntroPage from "./components/IntroPage";
-import FoodCategory from "./components/FoodCategory";
-import PopularCategory from "./components/PopularCategory";
-import PopularRestaurants from "./components/PopularRestaurants";
-import PromoBanner from "./components/PromoBanner";
-import PartnerComponent from "./components/PartnerComponent";
-import FAQSection from "./components/FAQSection";
-import StatsBar from "./components/StatsBar";
-import Footer from "./components/Footer";
-import BottemBar from "./components/BottemBar";
+import IntroPage from "./(components)/HOMECOMPONENTS/IntroPage";
+import FoodCategory from "./(components)/HOMECOMPONENTS/FoodCategory";
+import PopularCategory from "./(components)/HOMECOMPONENTS/PopularCategory";
+import PopularRestaurants from "./(components)/PopularRestaurants";
+import PromoBanner from "./(components)/HOMECOMPONENTS/PromoBanner";
+import PartnerComponent from "./(components)/HOMECOMPONENTS/PartnerComponent";
+import FAQSection from "./(components)/HOMECOMPONENTS/FAQSection";
+import StatsBar from "./(components)/HOMECOMPONENTS/StatsBar";
+import Footer from "./(components)/Footer";
+
 
 
 export default function Page() {
   return (
     <div>
+      {/* <h1 className="text-6xl">breadcrumb navigation</h1>
+      <h1 className="text-6xl">dinmoic routering</h1> */}
       <IntroPage />
       <FoodCategory />
       <PopularCategory />
@@ -24,8 +26,6 @@ export default function Page() {
       <FAQSection />
       <StatsBar />
       <Footer />
-
-
     </div>
   );
 }

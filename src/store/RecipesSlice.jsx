@@ -1,6 +1,6 @@
 "use client";
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
-import { getRecipes } from '@/app/API';
+import { getRecipes } from '@/app/ApisFolder/API';
 
 // Async thunks with unique action prefixes
 export const fetchRecipes = createAsyncThunk(
